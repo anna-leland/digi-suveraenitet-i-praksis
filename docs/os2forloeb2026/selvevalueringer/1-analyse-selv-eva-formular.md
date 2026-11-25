@@ -339,7 +339,7 @@ _Kodet som: K3 Uklart dokumentationskrav (7)._
 | --- | --- |
 | Vedlæg dokumentation for orientering. | Vedlæg dokumentation i form af _X_ for orientering.|
 
-Der er tvivl om, om hvem der skal orientere bestyrelsen og hvordan sådan en dokumentation skulle se ud. Tvil om det er produktforvalteren eller sekretariatet, der står for det? Flere skriver at deres produkt har eksisteret i OS2 i mange år, og de derfor antager bestyrelsen er bekendt med produktet.
+Der er tvivl om, om hvem der skal orientere bestyrelsen og hvordan sådan en dokumentation skulle se ud. Tvivl om det er produktforvalteren eller sekretariatet, der står for det? Flere skriver at deres produkt har eksisteret i OS2 i mange år, og de derfor antager bestyrelsen er bekendt med produktet.
 
 _Der findes endnu ikke et GH-issue om dette krav._
 
@@ -369,7 +369,7 @@ _Kodet som: K3 Uklart dokumentationskrav (4)._
 | --- | --- |
 | Beskrivelse af styregruppen og roller/ansvar/opgaver. | Navngiv på styregruppens medlemmer og beskriv konkrete opgaver som de varetager – eller link til en beskrivelser af dette.|
 
-Ét produkt svarer fyldestgørende ved at linke til beskrivelser af styregruppemedlemmer og opgaver via deres kommissorium. De andres beskrivelser er vague.\
+Ét produkt svarer fyldestgørende ved at linke til beskrivelser af styregruppemedlemmer og opgaver via deres kommissorium. De andres beskrivelser er vage.\
 Vejledningen skal tydeliggøres, hvis man ønsker navne og konkrete opgaver beskrevet. HHenvis evt til en beskrivelse af opgaver i en styregruppe på siden ["Arbejdsgrupper"](https://www.os2.eu/arbejdsgrupper) og opfordrer evt. til at de udfylder et kommissorium for styregruppen.
 
 _Der findes endnu ikke et GH-issue om dette krav._
