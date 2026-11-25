@@ -66,7 +66,7 @@ Men motivationen til overhovedet at udfylde formularen kan samtidig falde, hvis 
 De fleste interviewpersoner indrømmer, at de ikke er klar over hvad næste skridt er i processen, og mens flere ikke vidste at governance rapporten af deres produkt skulle lægge offentligt, fandt andre produktforvaltere åbenheden implicit. Disse forventninger er fx med til at styre om en produktforvalter henviser direkte til code reviews eller ikke tør, men frygt for at eksponere produktets sårbarheder.
 
 ### **Derfor vil min anbefaling være:** 
-Først og fremmest at reformulere vejledningerne for at kæmpe imod sværhedsgraden og den tekniske barriere, og dermed holde motivationen oppe og for at få så fyldestgørende og dokumenterede svar som muligt. Mine 22 forslag til reformuleringer gennemgåes nedenfor.\
+Først og fremmest at reformulere vejledningerne for at kæmpe imod sværhedsgraden og den tekniske barriere, og dermed holde motivationen oppe og for at få så fyldestgørende og dokumenterede svar som muligt. Mine 22 forslag til reformuleringer gennemgåes nedenfor.
 
 Motivationen til at gøre sig umage eller at turde at være ærlig om mangler, uden at frygte for konsekvenserne, bliver også i høj grad styret af forventningen til, hvad resultatet skal bruges til. Det er derfor en central anbefaling, at selvevalueringen og vurderingen tydeligt kommunikeres som kladder: at selvevauleringen ikke udgives offentligt, før produktforvalteren har modtaget feedback fra sekretariatet og har haft en chance for at rette til. Så falder prisen ved at være ærlig om de ting, man er i tvivl om lever op til ens niveau; og datakvaliteten i svarerene stiger forhåbentlig.
 Helt konkret, bør forløbet skitseres konkret både i invitations-emailen, på audit.os2.eu og kort i toppen af formularen, så man er klædt på inden formularen den udfyldes. 
@@ -170,6 +170,7 @@ Nævn evt. også, at hjemmeside kan bruges som eksempel på dokumentation.
 
 _Der findes endnu ikke et GH-issue om dette krav._
 
+***
 
 ### OBS: Hvor er F8 og F9?
 
