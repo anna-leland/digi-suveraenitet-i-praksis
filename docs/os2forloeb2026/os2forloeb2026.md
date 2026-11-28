@@ -125,6 +125,8 @@ Jeg har gennemført kvalitative interviews med forskellige profiler omkring OS2-
 
 Empiri fra interviewene bruges i alle 4 analyser, og der spørgers i interviewguiden derfor både ind til konkrete problemer i selve formularen og bredere erfaringer med evalueringsprocessen, vurderingen fra sekretariatet og governancearbejdet omkring produkterne.
 
+Alle citater og input fra interviews er anonymiseret i analyserne. Det eneste sted en produktforvalter nævnes ved navn er i empirien fra den ene brugertest som er lavet med Mathias, som er product owner på OS2ai. 
+
 ---
 
 

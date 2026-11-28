@@ -9,11 +9,9 @@ Arbejdet undersøger **digital suverænitet, open source-governance og selvevalu
 
 GitHub-repositoriet fungerer som den samlede dokumentation for projektet og indeholder både:
 
+- planer og tidslinjer for specialeforberedende forløb
 - arbejdsnoter og mødereferater
-- interviewnoter
-- planer og tidslinjer
-- analyser og refleksioner
-- bearbejdede resultater til offentliggørelse
+- analyser af selvevalueringsprocessen i OS2
 
 Materialet skrives i Markdown og versionsstyres med Git.
 
@@ -25,8 +23,8 @@ Udvalgte analyser, resultater og formidlede materialer publiceres gennem **GitHu
 
 I efteråret 2026 arbejder jeg blandt andet med:
 
-- analyse og facilitering af OS2's governance-selvevalueringer
-- identifikation af problemområder, automatiseringspotentialer og kompetencebehov
+- analyse af OS2's governance-selvevalueringer
+- identifikation af problemområder og forslag til forbedringer
 - organisatoriske udfordringer ved open source-governance og digital suverænitet
 - dokumentation og formidling af analyser og resultater
 
@@ -34,11 +32,10 @@ I efteråret 2026 arbejder jeg blandt andet med:
 
 Det empiriske arbejde forventes at danne grundlag for et speciale om blandt andet:
 
-- digital suverænitet
-- open source-governance
+- digital suverænitet i praksis
 - implementering af open source i den offentlige sektor
-- Big Tech-afhængighed
-- *Public Money, Public Code*
+- Big Tech og infrastrukturel afhængighed
+- digital handlefrihed
 
 ---
 
