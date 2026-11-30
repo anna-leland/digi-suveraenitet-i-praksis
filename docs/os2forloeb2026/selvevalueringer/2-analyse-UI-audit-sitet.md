@@ -16,7 +16,7 @@ Analysen peger især på problemer med navigation, uklare begreber, tekniske bar
 
 Analysen bygger på min egen gennemgang af audit.os2.eu med inspiration fra walkthrough-metoden (Light et al., 2018), en brugertest med Mathias fra OS2ai (Hertzum, 2020) samt interviews med produktforvaltere.
 
-Jeg bruger særligt Light et al.s begreb _environment of expected use_ til at undersøge, hvem sitet henvender sig til, og Davis' (2020) affordancebegreb til at se på, hvordan brugerfladen guider brugeren, og hvilke tekniske færdigheder den forudsætter.
+Jeg bruger bl.a. Light et al.s begreb _environment of expected use_ til at undersøge, hvem sitet henvender sig til, og Davis' (2020) affordancebegreb til at se på, hvordan brugerfladen guider brugeren, og hvilke tekniske færdigheder den forudsætter.
 
 Referencer:\
 Light, B., Burgess, J., & Duguay, S. (2018). The walkthrough method: An approach to the study of apps. _New Media & Society, 20_(3), 881–900. https://doi.org/10.1177/1461444816675438

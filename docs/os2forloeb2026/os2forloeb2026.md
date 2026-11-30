@@ -34,7 +34,7 @@ Målet er, at selvevalueringen ikke alene opleves som et kontrolkrav, men funger
 
 **Modtagelsen i produktfællesskaberne - en hård fødsel**
 
-Forløbet blev meldt ud via email 11. maj 2026 og havde frist 30. juli. 
+Forløbet blev meldt ud via email 11. maj 2026 og havde frist 30. juli. På community meetupet i juni 2025 fik de deltagende fra produktfællesskaberne også lejlighed til at lære mere om governance og det selvevalueringsforløb de snart skulle i gang med.
 Konceptet om selvevalueringer blevet modtaget med blandede følelser i produktfællesskaberne, og opleves uoverskueligt for flere og som 'endnu' en opgave i de frivillige styre- og koordinationsgrupper, men særligt for de (i forvejen travle) produktforvaltere, som ender med at skulle koordinere og udfylde selvevalueringen, trods ansvaret for dets indhold ligger hos styregruppen. Over ⅔ af produkterne har bedt om forlængelse af deres frist.
 Ifølge sekretariatsleder Rasmus, har processen indtil videre været stejl og der er allerede synliggjort flere steder, hvor krav og vejledninger i selvevalueringsformularen har været vanskelige at forstå eller besvare. Denne feedback dokumenteres bl.a. som [issues i GitHub](https://github.com/OS2offdig/governance_report_template/issues) og skal bruges i videreudviklingen af processen.
 
