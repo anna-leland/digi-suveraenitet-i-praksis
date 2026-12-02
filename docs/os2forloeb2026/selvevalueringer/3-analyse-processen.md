@@ -19,7 +19,7 @@ Analysen bygger på interviews, dokumentanalyse af emailen, walkthrough, brugert
 - "Ikke orienteret om at selvevaluering skal ligge åbent"
 - og "Syn på niv-sætning & vurdering - endelig eller ikke?"
 
-Teori-wise, bruges Hall som blik på forskellen mellem det, OS2 forsøger at kommunikere (encoding), og det produktforvalterne faktisk forstår (decoding). McLuhans begreb om "medium is the message" bruges til at skelne mellem medier og hvad email, hjemmeside og diagram hver især bør bruges til.
+Teori-mæssigt, bruges Hall som blik på forskellen mellem det, OS2 forsøger at kommunikere (encoding), og det produktforvalterne faktisk forstår (decoding). McLuhans begreb om "medium is the message" bruges til at skelne mellem medier og hvad email, hjemmeside og diagram hver især bør bruges til.
 
 Referencer:\
 Hall, S. (1993). Encoding, decoding. In S. During (Ed.), _The cultural studies reader_ (pp. 507–517). Routledge.
@@ -32,21 +32,21 @@ McLuhan, M. (1964). _Understanding media: The extensions of man_. McGraw-Hill. 
 
 ### 1. Årshjulet bliver ikke forstået ens
 
-Interviewene viser, at der ikke er en fælles forståelse af, hvor ofte selvevalueringen skal gentages. Det er på trods af, at invitationsemailen lægger op til en proces “forår og efterår”, og forsiden på audit.os2.eu beskriver, at evalueringerne offentliggøres to gange årligt.
+Interviewene viser, at der ikke er en fælles forståelse af, hvor ofte selvevalueringen skal gentages. Det er på trods af, at invitationsemailen lægger op til en proces i “forår og efterår”, og forsiden på audit.os2.eu beskriver, at evalueringerne offentliggøres to gange årligt.
 
 Tre af de interviewede produktforvaltere var i tvivl om, hvorvidt processen skulle være årlig eller halvårlig. To var ret sikre på, at den måtte være årlig og ikke burde ske oftere, mens én mente, at den både er og bør være halvårlig, så man løbende har føling med selvevalueringen.
 
-Selv om hyppigheden altså allerede er beskrevet både i emailen og på hjemmesiden, er den ikke blevet tydelig nok for produktforvalterne. Om processen fremadrettet bliver årlig eller halvårlig, bør rytmen derfor meldes endnu klarere ud, fx i procesdiagrammet og i toppen af selvevalueringsformularen. Det kan samtidig kommunikeres ud i produktforvalternetværket, at selvevalueringen skal indregnes som en fast del af produktets årshjul og ikke komme som en ny overraskelse hver gang.
+Selv om hyppigheden altså allerede er beskrevet både i emailen og på hjemmesiden, er den ikke blevet tydelig nok for produktforvalterne. Om processen fremadrettet bliver årlig eller halvårlig, bør rytmen derfor meldes endnu klarere ud, fx i procesdiagrammet og i toppen af selvevalueringsformularen. Det kan samtidig kommunikeres ud i produktforvalternetværket, at selvevalueringen skal indregnes som en fast del af produktets årshjul, så det ikke kommer som en overraskelse hver gang.
 
 ### 2. Åbenhed er ikke kommunikeret tydeligt nok
 
-Temaet om åbenhed i interviewdataen viser, at flere grundlæggende synes, at åbenhed passer naturligt til OS2, men samtidig er usikre på, hvad der konkret bliver offentliggjort og hvornår. Det betyder også, at de ikke nødvendigvis forventer, at det de sidder og udfylder, senere bliver lagt offentligt.
+Temaet om åbenhed i interviewdataene viser, at flere grundlæggende synes, at åbenhed passer naturligt til OS2, mens andre er usikre på, hvad der konkret bliver offentliggjort og hvornår.
 
 I starten blev de første selvevalueringer, der rullede ind i sensommeren 2026, lagt offentligt på audit.os2.eu. Nogle produktforvaltere fandt det intuitivt, og enkelte nævnte det ligefrem som hjælpsomt, fordi de kunne bruge andre produkters besvarelser som inspiration til deres egen.
 
 Andre havde derimod opfattet selvevalueringen som et internt arbejdsdokument eller en kladde til sekretariatet og blev overraskede over, at den kunne læses offentligt. Nogle nævnte, at de ville have udfyldt formularen anderledes, hvis de havde vidst det. Det kan påvirke, hvor åbent man beskriver mangler og problemer, fx omkring code reviews eller sikkerhedsopsætning, og dermed også hvor retvisende et billede selvevalueringen giver.
 
-Den første vurdering fra sekretariatet blev også lagt offentligt, mens den stadig var under behandling. Det blev modtaget meget negativt af det pågældende produkt, som reagerede på, at både vurderingen og en mulig nedgradering var synlig, før de havde haft mulighed for at kommentere eller arbejde videre med forbedringer. Efter dialog med produktet blev vurderingen og de resterende offentliggjorte selvevalueringer taget ned igen.
+Den første vurdering af et produkt udformet af sekretariatet blev også lagt offentligt, mens den stadig var under behandling. Det blev modtaget meget negativt af det pågældende produkt, som reagerede på, at både vurderingen og en mulig nedgradering var synlig, før de havde haft mulighed for at kommentere eller arbejde videre med forbedringer. Efter dialog med produktet blev vurderingen og de resterende offentliggjorte selvevalueringer taget ned igen.
 
 Det skift mellem først at lægge materialet åbent og derefter fjerne det har bidraget til usikkerheden om, hvad der bliver offentligt og hvornår. Den usikkerhed ser også ud til at være nået videre til produkter, som endnu ikke havde udfyldt deres selvevaluering.
 
@@ -58,7 +58,7 @@ Interviewene viser også usikkerhed om, hvornår sekretariatets tilbagemelding s
 
 Selvevalueringen bliver på tværs af interviewene opfattet som et arbejdsredskab, som produktet bør kunne arbejde videre med. Flere forventer derfor også mulighed for at reagere på sekretariatets feedback, forklare deres besvarelse, forbedre dokumentationen eller rette en reel mangel, før vurderingen bliver endelig.
 
-Det er vigtigt, fordi sekretariatets første tilbagemelding ikke nødvendigvis siger alt om produktets reelle situation. Et krav kan eksempelvis fremstå som ikke opfyldt, fordi dokumentationen i selvevalueringen mangler, selv om produktet i praksis er tættere på at leve op til kravet. Samtidig viser interviewene, at niveauet betyder meget for nogle produkter, og at en mulig nedgradering derfor opleves som noget, der har reel betydning – især hvis denne lægges offentligt, før man får chance for at reagere på det.
+Det er vigtigt, fordi sekretariatets første tilbagemelding ikke nødvendigvis siger alt om produktets reelle situation. Et krav kan eksempelvis fremstå som "ikke opfyldt", fordi dokumentationen i selvevalueringen mangler, selv om produktet i praksis lever op til kravet. Samtidig viser interviewene, at niveauet betyder meget for nogle produkter, og at en mulig nedgradering derfor opleves som noget, der har reel betydning – især hvis denne lægges offentligt, før man får chance for at reagere på det.
 
 Det eneste interviewede produkt, der på nuværende tidspunkt har modtaget sekretariatets tilbagemelding, var også i tvivl om, hvilken status den havde. De tog efterfølgende dialogen med sekretariatet, blandt andet fordi tilbagemeldingen blev oplevet som mere resolut, end de havde forventet.
 
@@ -108,12 +108,12 @@ Diagrammet ville have gavn af at tydeliggøre feedback og dialog som et stadie f
 Bestyrelsessporet er også svært at aflæse. Det fremgår ikke tydeligt, hvad “generelle tiltag” betyder, eller hvad pilene mellem styregruppe- og bestyrelsessporet viser. Sekretariatet optræder samtidig flere steder i begge spor, selv om sekretariatet i praksis har sin egen rolle mellem produktet og bestyrelsen.
 
 I mit forslag har jeg derfor lavet **tre tydelige spor for styregruppe, sekretariat og bestyrelse**. Det gør det lettere at se, hvem der har ansvar hvornår, og gør feedbackforløbet mere tydeligt:\
-første aflevering → sekretariatets feedback → eventuelle rettelser → endelig vurdering.\
+**aflevering → feedback → mulighed for rettelser → endelig vurdering → offentliggørelse**\
 Jeg har også markeret det interne arbejds- og dialogforløb særskilt fra offentliggørelsen, så det bliver tydeligt, hvornår processen går fra intern behandling til et offentligt resultat.
 
 Jeg har samtidig lavet diagrammet **horisontalt og mere lineært**, så processen læses fra venstre mod højre. Det var også noget Mathias efterspurgte i brugertesten, hvor han oplevede det oprindelige diagram som overvældende, især da man ikke kunne overskue det i ét browservindue, fordi det var så højt. Det nye forslag udnytter samtidig 'dead space' på siden ved at lægge diagrammet horisontalt. 
 
-**En note om formater**: Det er mit indtryk, at formuleringerne i tekstboksene til dels er skyld i manglende overblik i diagrammet, men det virker også til, at selve Mermaids-diagram struktur er med til at spænde ben. Jeg har derfor tegnet mit diagram i Figma, men downloadet det som en SVG-fil, så den kan lægges ind i .md-filer og trods man giver afkald på versionsstyringen i Git som Mermaid tilbyder, vil SVG-filen kunne hentes ned og nemt redigeres i fx. Figma og lægges op igen uden at miste kvaliteten, som hvis det havde været fx et PNG.
+**En note om formater**: Det er mit indtryk, at formuleringerne i tekstboksene til dels er skyld i manglende overblik i diagrammet, men det virker også til, at selve Mermaids-diagram struktur er med til at spænde ben. Jeg har derfor tegnet mit diagram i Figma, men downloadet det som en SVG-fil, så den kan lægges ind i .md-filer og trods man giver afkald på versionsstyringen i Git som Mermaid tilbyder, vil SVG-filen kunne hentes ned og nemt redigeres i fx. Figma og lægges op igen uden at miste kvaliteten, som hvis det havde været fx et PNG. SVG-filen ligger [åbent i mit repo](https://github.com/anna-leland/digi-suveraenitet-i-praksis/blob/main/docs/os2forloeb2026/images/forslag-til-opdatering-proces-diagram-uden-titel.svg), så den frit kan genbruges og omdesignes.
 
 **Nuværende proces-diagram**
 

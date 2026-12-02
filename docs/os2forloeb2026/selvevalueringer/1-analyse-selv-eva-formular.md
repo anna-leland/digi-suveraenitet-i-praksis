@@ -32,18 +32,9 @@ Reference:\
 Krosnick, J. A., & Presser, S. (2010). Question and questionnaire design. In P. V. Marsden & J. D. Wright (Eds.), _Handbook of survey research_ (2nd ed., pp. 263–313). Emerald Group Publishing.
 
 ## **Fund og ændringsforslag**
-Gennem interviews, dokumentanalyser af de individuelle rapporter og en samlet en tværgående analyse, er jeg kommet frem at 22 ud af 43 af formularens krav, har indikationer på problemer hos produktforvalterne, der har udfyldt formularer. Denne rapport giver først et overblik over generelle tværgående fund, og kommer derefter med konkrete forslag til reformulering af de 22 kravs-vejledninger.
+Gennem interviews, dokumentanalyser af de individuelle rapporter og en samlet tværgående analyse, er jeg kommet frem at 22 ud af 43 af formularens krav har indikationer på problemer hos produktforvalterne, som har udfyldt formularer. Denne rapport giver først et overblik over generelle tværgående fund, og kommer derefter med konkrete forslag til reformulering af de 22 kravs-vejledninger.
 
-De 22 forslag nedenfor kommer med forslag til at rette konkrete formuleringer, men de vigtigste observationer fra mit materiale går på tværs af kravene. De kan forklare, hvorfor de modtagne selvevalueringer kan opleves som mindre fyldestgørende, end man havde håbet fra sekretariatets side, og peger på hvad der kan gøres ved det i et re-design af formularen.
-
-#### En note om automatiseringer
-
-Sekretariatet har foreslået automatisering som en mulig måde at gøre udfyldelsen lettere, særligt for produktforvaltere uden stor teknisk viden. Mine interviews peger dog på, at selve udfyldelsen også har en opdragende funktion, fordi produktforvalterne bliver nødt til at forholde sig til og forstå de krav, de skal leve op til.
-
-En af de mere it-kyndige produktforvaltere påpegede desuden, at automatisering ville kræve en del teknisk opsætning, uden nødvendigvis at sikre bedre kvalitet. Eksempelvis kan man automatisere kontrollen af, om et README-dokument eller en beskrivelse af politisk kommunikation findes, men det kræver stadig et menneske at vurdere, om indholdets kvalitet faktisk lever op til kravene.
-
-Det stemmer også med Rasmus' overvejelser om først at lade produktforvalterne få mere føling med kravene og automatisere på sigt. Derfor har jeg valgt ikke at undersøge automatisering nærmere i denne analyse, da jeg vurderer, at mindre ændringer i formularens sprog og vejledning vil kunne forbedre selvevalueringen markant, uden at kræve større tekniske ændringer.
-
+De 22 forslag nedenfor giver konkrete bud på, hvordan vejledningerne til forskellige krav kan omformuleres. Men de vigtigste observationer fra mit materiale går på tværs af kravene, og gennemgås inden som overordnede fund. De kan forklare, hvorfor de modtagne selvevalueringer kan opleves som mindre fyldestgørende, end man havde håbet fra sekretariatets side, og peger på hvad der kan gøres ved det i et re-design af formularen.
 
 ### **Overordnede fund i interviews og dokumentanalyser:**
 
@@ -58,23 +49,29 @@ Den tekniske viden varierer markant blandt produktforvalterne. En interviewet pr
 **Motivationen**\
 Produktforvalteren kan være stærkt motiveret, fordi selvevalueringen er obligatorisk og har betydning for produktets governance. 
 
-Dog kan frygten for hvilke konsekvenser ens selvevaluering vil få, være en så stærk faktor at den modarbejder processen. Flere produktforvaltere oplever, at der er meget på spil fx var flere nervøse for, om vurderingen de ville modtage er et øjebliksbillede, eller om de kan blive "straffet" med et dyk i niveau. Det var særligt de trafiklys-farverne og de røde kryds samt negative formuleringer som "Kriteriet er IKKE opfyldt" de blev skærmt af.\
-Når en besvarelse føles endelig, er der ifølge Krosnick & Pressers teori risiko for, at man overdriver i den ønskværdige retning (social desirability bias, s. 285) – som når en af produktforvalterne hellere vil prøve at udfordre selve kravet end at svare nej, fordi de tænker det kunne få dårlige konsekvenser for produktet. Denne frygt tyder på , at produktforvalterne forbinder governance-processen med et revisionsværktøj, som de skal frygte og rette ind efter i første forsøg for at undgå en 'straf' – hvilket jo er ærgeligt, når det fra sekretariatets side er tiltænkt som et dialogværktøj der, efter flere runder feedback, skal være med til at dokumentere ens governance niveau.
+Dog kan frygten for hvilke konsekvenser ens selvevaluering vil få, være en så stærk faktor at den modarbejder processen. Flere produktforvaltere oplever, at der er meget på spil fx var flere nervøse for, om vurderingen de ville modtage er et øjebliksbillede, eller om de kan blive "straffet" med et dyk i niveau. Det var særligt trafiklys-symbolerne og de røde kryds samt negative formuleringer som "Kriteriet er IKKE opfyldt" de blev skærmt af.\
+Når en besvarelse føles endelig, er der ifølge Krosnick & Pressers teori risiko for, at man overdriver i den ønskværdige retning (social desirability bias, s. 285) – som når en af produktforvalterne fx hellere vil prøve at udfordre selve kravet end at svare nej, fordi de tænker det kunne få dårlige konsekvenser for produktet. Denne frygt tyder på, at produktforvalterne forbinder governance-processen med et revisionsværktøj, som de skal frygte og rette ind efter i første forsøg for at undgå en 'straf' – hvilket jo er ærgeligt, når det fra sekretariatets side er tiltænkt som et dialogværktøj der, efter flere runder feedback, skal være med til at dokumentere ens governance niveau.
 
-Men motivationen til overhovedet at udfylde formularen kan samtidig falde, hvis formularen virker uoverskuelig, irrelevant eller som administrativt merarbejde i en allerede høj arbejdsbunke. Én produktforvalter er fx overbevist om, at der "ikke sker noget" efter afleveringen, og spørgsmålet om, hvorvidt besvarelsen fører til noget nyttigt, hænger direkte sammen med, hvor meget man orker at sætte ind i den. En ande produktforvalter, der ikke har megen tid, beskriver selv, at de holder sig til korte svar og "undgår lange romaner" – det er eksempel på satisficing, når motivationen bukker under for tidspresset.
+Men motivationen til overhovedet at udfylde formularen kan samtidig falde, hvis formularen virker uoverskuelig, irrelevant eller som administrativt merarbejde i en allerede høj arbejdsbunke. Én produktforvalter er fx overbevist om, at der "ikke sker noget" efter afleveringen, og spørgsmålet om, hvorvidt besvarelsen fører til noget nyttigt, hænger direkte sammen med, hvor meget man magter at sætte ind i den. En ande produktforvalter, der ikke har megen tid, beskriver selv, at de holder sig til korte svar og "undgår lange romaner" – det er eksempel på satisficing, når motivationen bukker under for tidspresset.
 
 De fleste interviewpersoner indrømmer, at de ikke er klar over hvad næste skridt er i processen, og mens flere ikke vidste at governance rapporten af deres produkt skulle lægge offentligt, fandt andre produktforvaltere åbenheden implicit. Disse forventninger er fx med til at styre om en produktforvalter henviser direkte til code reviews eller ikke tør, men frygt for at eksponere produktets sårbarheder.
 
 ### **Derfor vil min anbefaling være:** 
-Først og fremmest at reformulere vejledningerne for at kæmpe imod sværhedsgraden og den tekniske barriere, og dermed holde motivationen oppe og for at få så fyldestgørende og dokumenterede svar som muligt. Mine 22 forslag til reformuleringer gennemgåes nedenfor.
+Først og fremmest at reformulere vejledningerne for at kæmpe imod sværhedsgraden og den tekniske barriere, og dermed holde motivationen oppe og for at få så fyldestgørende og dokumenterede svar som muligt. Mine 22 forslag til reformuleringer gennemgås nedenfor.
 
-Motivationen til at gøre sig umage eller at turde at være ærlig om mangler, uden at frygte for konsekvenserne, bliver også i høj grad styret af forventningen til, hvad resultatet skal bruges til. Det er derfor en central anbefaling, at selvevalueringen og vurderingen tydeligt kommunikeres som kladder: at selvevauleringen ikke udgives offentligt, før produktforvalteren har modtaget feedback fra sekretariatet og har haft en chance for at rette til. Så falder prisen ved at være ærlig om de ting, man er i tvivl om lever op til ens niveau; og datakvaliteten i svarerene stiger forhåbentlig.
-Helt konkret, bør forløbet skitseres konkret både i invitations-emailen, på audit.os2.eu og kort i toppen af formularen, så man er klædt på inden formularen den udfyldes. 
-- I [del-analyse 2: Analyse af audit.os2.eu hjemmesiden](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/2-analyse-UI-audit-sitet.html) gennemgåes konkrete problemer på audit.os2.eu og forslag til ændringer . 
+Motivationen til at gøre sig umage eller at turde at være ærlig om mangler, uden at frygte for konsekvenserne, bliver også i høj grad styret af forventningen til, hvad resultatet skal bruges til. Det er derfor en central anbefaling, at selvevalueringen og vurderingen tydeligt kommunikeres som kladder: at selvevauleringen ikke udgives offentligt, før produktforvalteren har modtaget feedback fra sekretariatet og har haft en chance for at rette til. Så falder prisen ved at være ærlig om de ting, man er i tvivl om lever op til ens niveau; og datakvaliteten i svarerene stiger forhåbentlig. Helt konkret, bør forløbet skitseres konkret både i invitations-emailen, på audit.os2.eu og kort i toppen af formularen, så man er klædt på inden formularen den udfyldes. 
+
+- I [del-analyse 2: Analyse af audit.os2.eu hjemmesiden](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/2-analyse-UI-audit-sitet.html) gennemgås konkrete problemer på audit.os2.eu og forslag til ændringer. 
 - Hvordan kommunikationen om processen kan forbedres bliver også udfoldet i [del-analyse 3: Processen om goverance i OS2.](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/3-analyse-gov-processen.html)
 - Et led i kommunikation handler også om den semiotik, der benyttes. Der dykkes ned i symbolernes betydning i [del-analyse 4: Semiotik i selvevaluering og feedback](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/3-analyse-processen.html).
 
+#### En note om automatiseringer
 
+Sekretariatet har foreslået automatisering som en mulig måde at gøre udfyldelsen lettere, særligt for produktforvaltere uden stor teknisk viden. Mine interviews peger dog på, at selve udfyldelsen også har en opdragende funktion, fordi produktforvalterne bliver nødt til at forholde sig til og forstå de krav, de skal leve op til.
+
+En af de mere it-kyndige produktforvaltere påpegede desuden, at automatisering ville kræve en del teknisk opsætning, uden nødvendigvis at sikre bedre kvalitet. Eksempelvis kan man automatisere kontrollen af, om et README-dokument eller en beskrivelse af politisk kommunikation findes, men det kræver stadig et menneske at vurdere, om indholdets kvalitet faktisk lever op til kravene.
+
+Det stemmer også med Rasmus' overvejelser om først at lade produktforvalterne få mere føling med kravene og automatisere på sigt. Derfor har jeg valgt ikke at undersøge automatisering nærmere i denne analyse, da jeg vurderer, at mindre ændringer i formularens sprog og vejledning vil kunne forbedre selvevalueringen markant, uden at kræve større tekniske ændringer.
 
 
 ## Konkrete forslag til reformulering af 22 kravs-vejledninger:
@@ -88,7 +85,7 @@ _Kodet som: K1 Fortolkningsvariation (5), K2 Manglende vejledning (1), K3 Uklart
 | --- | --- |
 | Beskriv eller henvis til en formel accept fra ledelse hos initiativtagerne til løsningen. | Beskriv eller henvis til en formel accept fra ledelse hos initiativtagerne til løsningen eller henvis til antallet af tilslutningsaftaler. Vigtigt for at undgå at produkter er personbundne eller falder til jorden. |
 
-Ingen har formel dokumentation på accept udover få, som bruger antallet af tilslutningsaftaler som bevis på accept, men er i tvivl om det er hvad der efterspørges. Andre forstår ikke hvorfor accept fra lokal linjeledelse er afgørende. Forvirringen fremgår både i formularsvarene og i flere interviews.\
+Ingen af svarene indeholder formel dokumentation på accept udover få, som bruger antallet af tilslutningsaftaler som bevis på accept, men er i tvivl om det er hvad, der efterspørges. Andre forstår ikke hvorfor accept fra lokal linjeledelse er afgørende. Forvirringen fremgår både i formularsvarene og i flere interviews.\
 Uddyb derfor hvorfor det er afgørende, så man kan undgå personbundne projekter, der falder til jorden (eller en anden begrundelse). Gør det også klart, at tilslutningsaftaler udgør tilstrækkelig dokumentation.
 
 _Der findes endnu ikke et GH-issue om dette krav._
@@ -189,9 +186,9 @@ _Kodet som: K3 Uklart dokumentationskrav (6).
 
 | Vejledning før | -> Nyt forslag til vejledning |
 | --- | --- |
-| Beskriv Hvilke kodestandarder projektet følger. Evt. med links til eksterne guides og supplerende retningslinjer. | Beskriv hvilke kodestandarder projektet følger. Fx xx, xx eller xxx (henvisning af link). |
+| Beskriv Hvilke kodestandarder projektet følger. Evt. med links til eksterne guides og supplerende retningslinjer. | Beskriv hvilke kodestandarder projektet følger. Fx xx, xx eller xxx (henvisning til eksempler på kodestandarder). |
 
-Flere misforstår og henviser til teknisk gæld i deres gamle kode. Gør det tydeligt, at det er konkrete navne på programmeringssprog og kodestandarder, der skal henvises til og kom evt med eksempler på kodestandarder. Ret ‘H’ i 'hvilke'. Rasmus har også oprettet et issue der italesætter samme problematik.
+Flere misforstår og henviser til teknisk gæld i deres gamle kode. Gør det tydeligt, at det er konkrete navne på programmeringssprog og kodestandarder, der skal henvises til og kom evt med eksempler på kodestandarder. Ret ‘H’ i 'hvilke'. Rasmus har også oprettet et issue, der italesætter samme problematik.
 
 Link til GH-issue: https://github.com/OS2offdig/governance_report_template/issues/94 
 
@@ -204,11 +201,11 @@ _Kodet som: K2 Manglende vejledning (1), K3 Uklart dokumentationskrav (2), K4 Uh
 
 | Vejledning før | -> Nyt forslag til vejledning |
 | --- | --- |
-| Redegør for driftspartner(e), ansvar og finansiering. Hvem drifter, hvem vedligeholder og hvem koordinerer? Beskriv også: Hvordan kører løsningen (on-prem, cloud, container, SaaS)? Hvilke komponenter indgår (fx databaser, API'er, microservices)? Hvilke værktøjer bruges til monitorering, deployment og backup? |  Adspørg evt leverandør for en teknisk gennemgang af drifts- og vedligeholdes setup og udfyld følgende:  |
+| Redegør for driftspartner(e), ansvar og finansiering. Hvem drifter, hvem vedligeholder og hvem koordinerer? Beskriv også: Hvordan kører løsningen (on-prem, cloud, container, SaaS)? Hvilke komponenter indgår (fx databaser, API'er, microservices)? Hvilke værktøjer bruges til monitorering, deployment og backup? |  Adspørg evt leverandør for en teknisk gennemgang af drifts- og vedligeholdes setup og udfyld følgende: Hvem drifter, hvem vedligeholder og hvem koordinerer? Hvordan kører løsningen (on-prem, cloud, container, SaaS)? Hvilke komponenter indgår (fx databaser, API'er, microservices)? Hvilke værktøjer bruges til monitorering, deployment og backup? |
 
 Ingen svarer på alle spørgsmålene i én boks; tyder på det er for uoverskueligt.\ 
 Ingen af underspørgsmålene nævner financiering, så træk det ud af vejledningen og hold fokus på på drift- og vedligeholdses-setup. Finansiering beskrives nemlig også i G10.\
-Rasmus har et fint forslag i GH-issue #95, som understreger hvorfor setuppet er vigtigt i forhold til leverandørafhængighed og overdragelse. 
+Rasmus har et fint forslag i GH-issue #95, som understreger hvorfor setuppet er vigtigt i forhold til leverandørafhængighed og overdragelse. Dette kan evt indgå i vejledeningen, som man forstår vigtigheden.
 
 Link til GH-issue: https://github.com/OS2offdig/governance_report_template/issues/95 
 
@@ -261,7 +258,7 @@ Sætningen "Er tværoffentlige behov, deling og fællesskab." virker for nogen l
 Kan finde et 2022-slideshow: <https://boks.os2.eu/s/MmWeim6cDFaHjK2?dir=/&editing=false&openfile=true> og strategipunkter for 2026: <https://www.os2.eu/os2s-vision-og-mission>. Men er sidstnævnte strategier for sekretariatet, eller produkterne?\
 Et par formuleringer i formålsparagraffen minder lidt om "Er tværoffentlige behov, deling og fællesskab" nemlig: "Fællesskabet skal sikre en governance ramme for open source i det offentlige samt muliggøre teknisk udveksling og videndeling" og "samarbejde, deling og digital udvikling". Men formål og strategi er vel ikke 1:1?
 
-Der arbejdes i et issue også på, at differenciere strategipunkterne S1, S3 og S5, der lægger vægt på, at gentagelserne skyldes forskellige krav i niveauerne. Det er en god ide, at gøre dette tydeligere.
+Der arbejdes i et issue også på, at differenciere strategipunkterne S1, S3 og S5, der lægger vægt på, at gentagelserne skyldes forskellige krav i niveauerne. Det er en god ide at gøre dette tydeligere.
 
 Link til GH-issue: https://github.com/OS2offdig/governance_report_template/issues/100
 
@@ -371,7 +368,7 @@ _Kodet som: K3 Uklart dokumentationskrav (4)._
 | Beskrivelse af styregruppen og roller/ansvar/opgaver. | Navngiv på styregruppens medlemmer og beskriv konkrete opgaver som de varetager – eller link til en beskrivelser af dette.|
 
 Ét produkt svarer fyldestgørende ved at linke til beskrivelser af styregruppemedlemmer og opgaver via deres kommissorium. De andres beskrivelser er vage.\
-Vejledningen skal tydeliggøres, hvis man ønsker navne og konkrete opgaver beskrevet. HHenvis evt til en beskrivelse af opgaver i en styregruppe på siden ["Arbejdsgrupper"](https://www.os2.eu/arbejdsgrupper) og opfordrer evt. til at de udfylder et kommissorium for styregruppen.
+Vejledningen skal tydeliggøres, hvis man ønsker navne og konkrete opgaver beskrevet. Henvis evt til en beskrivelse af opgaver i en styregruppe på siden ["Arbejdsgrupper"](https://www.os2.eu/arbejdsgrupper) og opfordrer evt. til at de udfylder et kommissorium for styregruppen.
 
 _Der findes endnu ikke et GH-issue om dette krav._
 
@@ -434,7 +431,7 @@ _Kodet som: K2 Manglende vejledning (3)._
 | --- | --- |
 | Vedlæg eller beskriv finansieringsaftalen. | Præcisér om dette er udover den almindelige økonomi til produktet, som finansieres gennem tilslutningsaftalerne. Tilføj evt. Udoglærs formulering som eksempel: "Der foreligger ikke en særskilt finansieringsaftale, som sikrer økonomi til koordinering og videreudvikling. Det økonomiske grundlag understøttes dog af de tilsluttede organisationers betaling via tilslutningserklæringen." |
 
-Flere er fovirrede over, om 'finansieringsaftalen' er udover den almindelige økonomi til produktet, som finansieres igennem tilslutningsaftaler. Eller om det blot skal bekræftes og dokumenteres, om hvorvidt der i økonomien, baseret på tilslutninger, er sat penge af til koordinering og videreudvikling.
+Flere er fovirrede over om 'finansieringsaftalen' er udover den almindelige økonomi til produktet, som finansieres igennem tilslutningsaftaler. Eller om det blot skal bekræftes og dokumenteres, om hvorvidt der i økonomien, baseret på tilslutninger, er sat penge af til koordinering og videreudvikling.
 
 _Der findes endnu ikke et GH-issue om dette krav._ 
 

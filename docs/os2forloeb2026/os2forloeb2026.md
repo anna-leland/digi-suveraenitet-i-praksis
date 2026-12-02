@@ -10,13 +10,13 @@ has_toc: true
 
 ### Specialeforberedende forløb hos OS2 · efteråret 2026
 
-Mit analysearbejde hos **OS2 – Offentligt Digitaliseringsfællesskab** undersøger, hvordan governanceprocessen omkring OS2's selvevalueringer kan gøres mere tydelig og understøttende for aktørerne i fællesskabet. Det gælder bl.a. produktkoordinatorer, styregrupper, sekretariatet, bestyrelsen, leverandører og anvendere, som alle i større eller mindre grad er inde over processen.
+Mit analysearbejde hos **OS2 – Offentligt Digitaliseringsfællesskab** undersøger, hvordan governanceprocessen omkring OS2's selvevalueringer kan gøres mere tydelig og understøttende for aktørerne i fællesskabet. Det gælder bl.a. produktforvaltere (herunder produktkoordinatorer, product owners, projektledere mm.) samt styregrupper, sekretariatet, bestyrelsen, leverandører og anvendere, som alle i større eller mindre grad er indover processen.
 
 **Analysernes fokus og afgrænsning**
 
 Analyserne tager primært udgangspunkt i produktforvalternes perspektiv og deres vej gennem selvevalueringsprocessen, da det i praksis ofte er dem, der koordinerer og udfylder selvevalueringen, selv om det overordnede ansvar for indholdet ligger hos styregruppen.
 
-Mit fokus er derfor på, hvordan formularen, hjemmesiden og kommunikationen omkring processen fungerer for dem, der skal bruge den. Analyserne går ikke nærmere ind i leverandørernes perspektiv eller de tekniske aspekter af governancekravene og deres efterlevelse. Det ligger uden for både undersøgelsens fokus og mine primære informationsvidenskabelige kompetencer, som særligt er inden for kommunikation, brugeroplevelse og organisatoriske processer.
+Mit fokus er derfor på, hvordan formularen, hjemmesiden og kommunikationen omkring processen fungerer for dem, der skal bruge den. Analyserne går ikke nærmere ind i leverandørernes perspektiv eller de tekniske aspekter af governancekravene og deres efterlevelse. Det ligger uden for både undersøgelsens fokus og mine primære informationsvidenskabelige kompetencer, som særligt er inden for kommunikation, brugeroplevelse og organisationsforståelse.
 
 Arbejdet tager udgangspunkt i den første større anvendelse af OS2's governance-selvevalueringer i 2026 og munder ud i fire analyser med udpegning af problemområder og konkrete forslag til forbedringer af forløbet.
 
@@ -26,7 +26,7 @@ Arbejdet tager udgangspunkt i den første større anvendelse af OS2's governance
 
 **Historisk kontekst for selvevalueringsprocessen**
 
-OS2 har gennem en længere periode haft fokus på at udbygge produktporteføljen og skabe plads til innovation så fællesskabet kunne vokse. selv om OS2 har haft sin [goverance/styringsmodel](https://boks.os2.eu/s/5mE8j8RLQeM4L7w?dir=/&editing=false&openfile=true) siden 2016, har der ikke været samme fokus på governance, fordi for stramme krav kunne risikere at blive en stopklods for nye produkter, før de for alvor kom i gang. I takt med organisationens professionalisering de senere år og den øgede opmærksomhed på OS2 grundet relevansen for open source og digital suverænitet fra politisk hold, stilles der nu større krav til, at governance niveauerne i OS2s projekter og produkter er dokumenteret.
+OS2 har gennem en længere periode haft fokus på at udbygge produktporteføljen og skabe plads til innovation så fællesskabet kunne vokse. Selv om OS2 har haft sin [governance/styringsmodel](https://boks.os2.eu/s/5mE8j8RLQeM4L7w?dir=/&editing=false&openfile=true) siden 2016, har der ikke været samme fokus på governance, fordi for stramme krav kunne risikere at blive en stopklods for nye produkter, før de for alvor kom i gang. I takt med organisationens professionalisering de senere år og den øgede opmærksomhed på OS2 grundet relevansen for open source og digital suverænitet fra politisk hold, stilles der nu større krav til, at governance niveauerne i OS2s projekter og produkter er dokumenteret.
 
 Derfor har OS2-sekretariatet med mandat fra bestyrelsen skabt en selvevalueringsproces, så produkter og projekter i første omgang selv kan gennemgå deres praksis ud fra governance-kravene, derefter få en vurdering fra sekretariatet om deres produktniveau (sandkasse, niveau 1, 2 eller 3) og halvårligt opdatere rapporten som projektet/produktet udvikler sig. De enkelte vurderinger for produkter og projekter skal på sigt ligge åbent på hjemmesiden os2.eu.
 
@@ -34,16 +34,18 @@ Målet er, at selvevalueringen ikke alene opleves som et kontrolkrav, men funger
 
 **Modtagelsen i produktfællesskaberne - en hård fødsel**
 
-Forløbet blev meldt ud via email 11. maj 2026 og havde frist 30. juli. På community meetupet i juni 2025 fik de deltagende fra produktfællesskaberne også lejlighed til at lære mere om governance og det selvevalueringsforløb de snart skulle i gang med.
-Konceptet om selvevalueringer blevet modtaget med blandede følelser i produktfællesskaberne, og opleves uoverskueligt for flere og som 'endnu' en opgave i de frivillige styre- og koordinationsgrupper, men særligt for de (i forvejen travle) produktforvaltere, som ender med at skulle koordinere og udfylde selvevalueringen, trods ansvaret for dets indhold ligger hos styregruppen. Over ⅔ af produkterne har bedt om forlængelse af deres frist.
-Ifølge sekretariatsleder Rasmus, har processen indtil videre været stejl og der er allerede synliggjort flere steder, hvor krav og vejledninger i selvevalueringsformularen har været vanskelige at forstå eller besvare. Denne feedback dokumenteres bl.a. som [issues i GitHub](https://github.com/OS2offdig/governance_report_template/issues) og skal bruges i videreudviklingen af processen.
+Selvom [OS2's styringsmodel](https://boks.os2.eu/s/5mE8j8RLQeM4L7w?dir=/\&editing=false\&openfile=true) har eksisteret i 10 år, var det først i 2025, at bestyrelsen besluttede at styrke dens anvendelse i praksis. Det skulle ske gennem halvårlige selvevalueringer, hvor produkterne dokumenterer deres efterlevelse af governancekravene, så OS2 får et bedre overblik over og større gennemsigtighed i governanceniveauet på tværs af produktporteføljen.
+På community meetupet i juni 2025 fik de deltagende fra produktfællesskaberne lejlighed til at stifte tættere bekendskab med OS2s styringsmodel og det selvevalueringsforløb de snart skulle i gang med.
+Forløbet blev offcielt sat igang via email 11. maj 2026 og produktfællesskaberne havde frist 30. juli 2026.
+Opgaven om selvevaluering af governance blevet modtaget med blandede følelser i produktfællesskaberne, og opleves uoverskueligt for flere og som 'endnu' en opgave i de frivillige styre- og koordinationsgrupper, men særligt for de (i forvejen travle) produktforvaltere, som ender med at skulle koordinere og udfylde selvevalueringen, trods ansvaret for dets indhold ligger hos styregruppen. Over ⅔ af produkterne har bedt om forlængelse af deres frist.
+Ifølge sekretariatsleder Rasmus, har processen indtil videre været stejl, og der er allerede synliggjort flere steder, hvor krav og vejledninger i selvevalueringsformularen har været vanskelige at forstå eller besvare. Denne feedback dokumenteres bl.a. som [issues i GitHub](https://github.com/OS2offdig/governance_report_template/issues) og skal bruges i videreudviklingen af processen.
 
 **Min faglige rolle i forløbet**
 
 Netop på grund af den svære modtagelse og de friktioner, som har vist sig i forløbet, er jeg som kandidatstuderende på
-informationsvidenskab, blevet hevet ind i for at analysere og forhåbentlig forbedre processen. 
-I mine studier har jeg haft fokus på organisationsetnografi, interfacedesign, kommunikation samt dokumentation af governance inden for GDPR, som jeg vil springe i spil i dette analysearbejde.
-Eftersom mit forestående specialesamarbejde med OS2 har "digital suverænitet i praksis" som fokus, er en gennemgang af OS2s selvevalueringsproces tilmed et konkret eksempel hvori jeg kan blive klogere på hvordan efterlevelse af governance bliver udøvet i praksis.
+Informationsvidenskab, blevet hevet ind i for at analysere og forhåbentlig forbedre processen. 
+I mine studier har jeg haft fokus på organisationsetnografi, interfacedesign, kommunikation samt dokumentation af governance inden for GDPR, som jeg vil bringe i spil i dette analysearbejde.
+Eftersom mit forestående specialesamarbejde med OS2 har "digital suverænitet i praksis" som fokus, er en gennemgang af OS2's selvevalueringsproces samtidig et konkret eksempel, der kan gøre mig klogere på, hvordan governance efterleves i praksis.
 
 **Ønsket om, hvordan analysen kan skabe værdi:**
 
@@ -70,7 +72,7 @@ Analysen munder ud i forslag til tydeligere formuleringer i vejledninger og hvor
 
 Analyse af **audit.os2.eu** med fokus på hvordan forløbet formidles med forslag til ændring i struktur og navigation, så sitet bliver mere overskueligt. 
 
-Der ses blandt andet på skellet mellem brugerrettet indhold og den mere tekniske backend/generator samt organiseringen af sider, overskrifter og beskrivelser.
+Der ses blandt andet på skellet mellem brugerrettet indhold og den mere tekniske backend-funktioner samt navigationen og organiseringen af sider og overskrifter.
 
 **[Læs analysen →](./selvevalueringer/2-analyse-UI-audit-sitet.md)**
 
@@ -78,10 +80,9 @@ Der ses blandt andet på skellet mellem brugerrettet indhold og den mere teknisk
 
 ## 3. Evalueringsprocessen
 
-Analyse af det samlede **evalueringsflow fra udsendelse og udfyldelse til vurdering og publicering**, med udgangspunkt i et walkthrough af den nuværende proces samt interviewdata om, hvordan processen opleves i praksis.
+Analyse af det samlede **evalueringsflow fra udsendelse og udfyldelse til vurdering og publicering**.
 
-Fokus er på, hvor processen skaber uklarhed, og hvordan den bedre kan understøtte både dem, der udfylder selvevalueringen, og sekretariatet, der efterfølgende vurderer den.
-
+Fokus er på, hvor processen skaber uklarhed, og hvordan den bedre kan understøtte både dem, der udfylder selvevalueringen, og sekretariatet, der efterfølgende vurderer den. Jeg foreslår et nyt proces-diagram for at overskueliggøre processen.
 
 **[Læs analysen →](./selvevalueringer/3-analyse-gov-processen.md)**
 
@@ -99,7 +100,7 @@ Formålet er at undersøge, hvordan vurderingerne kan formidles tydeligt uden at
 
 # Metoder, teori og datagrundlag
 
-Analyserne bygger på forskellige typer empiri, kvalitative undersøgelsesmetoder og relevant teori fra informationsvidenskab.
+Analyserne bygger på forskellige typer empiri, kvalitative undersøgelsesmetoder og relevant teori fra Informationsvidenskab.
 
 ## Datagrundlag og metoder
 
@@ -107,9 +108,9 @@ Analyserne bygger på forskellige typer empiri, kvalitative undersøgelsesmetode
 
 * De første syv selvevalueringer, der var afleveret pr. 1. september 2026.
 
-* Emailen af 11. maj 2026, der orienterede OS2's produktforvaltere og styregrupper om selvevalueringerne.
+* Emailen fra 11. maj 2026, der orienterede OS2's produktforvaltere og styregrupper om selvevalueringerne.
 
-* Sekretariatets skabelon til vurdering af selvevalueringerne samt den første gennemførte vurdering/evaluering.
+* Sekretariatets skabelon til vurdering af selvevalueringerne samt den første gennemførte vurdering/evaluering af et OS2-produkt.
 
 ### Walkthroughs og brugertest
 
@@ -125,7 +126,7 @@ Jeg har gennemført kvalitative interviews med forskellige profiler omkring OS2-
 
 Empiri fra interviewene bruges i alle 4 analyser, og der spørgers i interviewguiden derfor både ind til konkrete problemer i selve formularen og bredere erfaringer med evalueringsprocessen, vurderingen fra sekretariatet og governancearbejdet omkring produkterne.
 
-Alle citater og input fra interviews er anonymiseret i analyserne. Det eneste sted en produktforvalter nævnes ved navn er i empirien fra den ene brugertest som er lavet med Mathias, som er product owner på OS2ai. 
+Alle citater og input fra interviews er anonymiseret i analyserne. Det eneste sted en produktforvalter nævnes ved navn er i empirien fra den ene brugertest, der er lavet med Mathias, som er product owner på OS2ai. 
 
 ---
 

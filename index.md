@@ -4,6 +4,7 @@ layout: home
 nav_order: 1
 ---
 
+*Anna Matthäi Leland, specialestuderende på Informationsvidenskab på Aarhus Universitet*
 
 # Undersøgelse af digital suverænitet i praksis
 ### Specialeforberedende forløb i 2026 og specialesamarbejde i 2027
@@ -31,25 +32,27 @@ Baggrunden, metoderne og empirien jeg har indsamlet er beskrevet her: [Specialef
 * **[Selvevalueringsprocessen:](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/3-analyse-processen.html)** Analyse af, hvordan forløbet kommunikeres, herunder uklarheder om tidsfrister, offentliggørelse, feedback og endelige vurderinger.
 * **[Semiotik i selvevaluering og feedback](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/4-analyse-vurdering-fra-sek.html)**: Analyse af, hvordan ord, farver og symboler påvirker forståelsen af selvevalueringen og sekretariatets vurderinger, med forslag til tydeligere feedback.
 
-### Se planer for mit 2026 forløb her:
+### Se planer for mit forløb her:
 [Specialeforberedende forløb hos OS2 2026](./docs/os2forloeb2026/os2forloeb2026.html)
   - [Gameplan 2026](./docs/os2forloeb2026/gameplan2026.html)
   - [Onboarding august 2026](./docs/os2forloeb2026/onboarding_aug2026.html)
   - Oversit over opgaver formuleret som issues i et [project på GitHub](https://github.com/users/anna-leland/projects/1)
-
+  - Mit GitHub repository [findes her.](https://github.com/anna-leland/digi-suveraenitet-i-praksis) 
 
 # 📚 Specialesamarbejde i foråret 2027
 
 ## 🔎 Forskningsinteresser
 
-Projektet tager især udgangspunkt i følgende faglige interesser:
+Det specialeforberedende forløb i efteråret 2026 danner grobund for mit specialesamarbejde med OS2 i 2027. 
+
+Projektet tager især udgangspunkt i følgende af mine faglige interesser:
 
 - Big Techs magt i den moderne verden, herunder overvågningskapitalisme og opmærksomhedsøkonomi.
 - Dansk og europæisk frigørelse fra amerikansk Big Tech gennem digital suverænitet og open source.
 
 ## 💡 Foreløbige specialetemaer
 
-Det empiriske arbejde forventes at danne grundlag for et speciale om blandt andet:
+Det empiriske arbejde foretaget i OS2 forventes at danne grundlag for et speciale om blandt andet:
 
 - digital suverænitet i praksis
 - implementering af open source i den offentlige sektor

@@ -8,7 +8,7 @@ parent: Specialeforberedende forløb hos OS2 2026
 
 ### Fokus og hovedfund
 
-De første tre analyser har set på selve formularen, audit.os2.eu og kommunikationen af processen. Denne sidste analyse ser på, hvordan selvevalueringen og sekretariatets feedback kommunikeres gennem ord, farver og symboler.
+De første tre analyser har set på selve formularen, audit.os2.eu og kommunikationen af processen. Denne sidste analyse ser på, hvordan selvevalueringen og sekretariatets feedback kommunikeres gennem farver og symboler.
 
 Hovedfundet er, at symbolerne giver et hurtigt overblik, men samtidig kan få processen til at fremstå mere binær og karaktergivende, end den er tænkt. Hvis selvevalueringen skal fungere som dokumentation, øjebliksbillede og arbejdsredskab, bør feedbacken i højere grad signalere, at der er noget, produktet kan arbejde videre med.
 
@@ -37,7 +37,7 @@ Når sekretariatet efterfølgende giver feedback, skifter tegnsystemet til trafi
 
 Begge systemer gør det hurtigt at orientere sig. Til gengæld har især ❌ og 🔴 stærke konnotationer til fejl, stop eller bestået/dumpet. Det bliver i flere interviews nævnt, at symbolerne opfattes hårde og giver en følelse af, at vurdering er endelig. Det harmonerer dårligt med det indtryk sekretariatet har givet mig, nemlig at selvevalueringen skal fremstå som et øjebliksbillede og noget, produktet skal kunne arbejde videre med.
 
-Det er synd, fordi sekretariatets første feedback kan se mere alvorlig ud, end produktets reelle situation nødvendigvis er. Et rødt trafiklys kan eksempelvis skyldes, at et krav ikke er dokumenteret tilstrækkeligt i selvevalueringen, selv om produktet i praksis kan være tættere på at opfylde kravet. Og det er ærgerligt at have liggende offentligt. Ligeledes er det endnu en grund til at den første tilbagemelding ikke bør fremstå som en endelig dom, før produktet har haft mulighed for at forklare sig, forbedre dokumentationen eller rette en reel mangel.
+Det er synd, fordi sekretariatets første feedback kan se mere alvorlig ud, end produktets reelle situation nødvendigvis er. Et rødt trafiklys kan eksempelvis skyldes, at et krav ikke er dokumenteret tilstrækkeligt i selvevalueringen, selv om produktet i praksis kan være tættere på at opfylde kravet. Det opleves for flere produktforvaltere at slå pusten ud af dem, og gør frygten for at fejle stiger. De røde symboler medvirker til at den tilbagemelding produkterne får, kan fremstå som en endelig dom, før produktet har haft mulighed for at forklare sig, forbedre dokumentationen eller rette en reel mangel.
 
 ### 2. Kombinationen af symbol og skarp formulering gør feedbacken hårdere
 
@@ -52,7 +52,7 @@ meget resolut i sit udtryk. Jeg ville i stedet formulere den røde kategori i re
 **“Kravet er på nuværende tidspunkt ikke opfyldt og kræver en større indsats.”**
 
 Det ændrer ikke sekretariatets vurdering, men ændrer narrativet fra en endelig konstatering til en status, produktet kan arbejde videre med. En mindre skarp formulering ved siden af trafiklyset – eller i stedet for – kan derfor gøre feedbacken mindre karaktergivende, uden at den bliver mindre tydelig.
-Omformuleringen ville også understøtte, at det ikke er hensigten at alle krav opfyldes i alle projekter og produkter. Det fremgik i interviews med produktkoordinatorerne, at flere af produkterne ikke havde aspirationer mod at stige i niveau - hvorfor man fx markerede nogle krav som "irrelevante". Samtidig andre gik og tog tilløb til på et tidspunkt at stige, og brugte selvevalueringen som en anledning til at se, hvor de skulle forbedre sig, for at tage næste skridt. Derfor ville det være fint i formuleringen at give plads til, at begge dele er okay; hvilket igen understøtter, at selvevalueringen (og feedbacken man får) er en dokumentationen af, hvor produktet ligger pt og så kan man få en anbefaling til, hvis man vil forbedre et punkt - eller lade være.
+Omformuleringen ville også understøtte, at det ikke er hensigten at alle krav opfyldes i alle projekter og produkter. Det fremgik i interviews med produktkoordinatorerne, at flere af produkterne ikke havde aspirationer mod at stige i niveau - hvorfor man fx markerede nogle krav som "irrelevante". Samtidig gik andre og tog tilløb til på et tidspunkt at stige, og brugte selvevalueringen som en anledning til at se, hvor de skulle forbedre sig, for at tage næste skridt. Derfor ville det være fint i formuleringen at give plads til, at begge dele er okay; hvilket igen understøtter, at selvevalueringen (og feedbacken man får) er en dokumentationen af, hvor produktet ligger pt og så kan man få en anbefaling til, hvis man vil forbedre et punkt - eller lade være.
 
 
 ### 3. Feedback, der fremhæver anbefalinger over trafiklys-status 
@@ -62,9 +62,9 @@ En trafiklysmarkering fortæller først og fremmest status, men ikke nødvendigv
 
 Det står i kontrast til det dialogværktøj, som det virker til sekretariatet fortæller at selvevalueringen skal være. Desuden fremgår det i interviews, at produktkoordinatorne sætter pris på at få af vide, hvad der manglede, men mest af alt input til, hvad de kunne overveje at gøre fremadrettet. Selvevalueringen kan netop blive en åbenbaring for produkter, som måske uden at vide det, ikke har levet op til forventningerne - eller måske har de, men dokumentationen af det er ikke helt på plads. 
 
-Jeg kan se, i den ene evaluering/feedback som sekretariatet indtil videre har lavet, at der er blevet tilføjet endnu en kolonne kaldt "anbefaling". Det synes jeg fungerer rigtig godt, så produkterne både får indsigt i:
-**Vurderingsgrundlag** – hvorfor sekretariatet vurderer kravet sådan\
-**Anbefaling** – hvad produktet konkret kan arbejde videre med
+Jeg kan se, i den ene evaluering/vurdering/feedback som sekretariatet indtil videre har lavet, at der er blevet tilføjet endnu en kolonne kaldt "anbefaling". Det synes jeg fungerer rigtig godt, så produkterne både får indsigt i:\
+**Vurderingsgrundlag** – hvorfor sekretariatet vurderer kravet sådan.\
+**Anbefaling** – hvad produktet konkret kan arbejde videre med.\
 Og dermed er farverne faktisk ikke så vigtige. 
 
 ## Ændringsforslag
@@ -77,6 +77,6 @@ Det kan blandt andet gøres ved at:
 
 * bruge formuleringer som **“på nuværende tidspunkt ikke opfyldt”** frem for blot “ikke opfyldt”
 
-* forsætte med felterne **vurderingsgrundlag** og **anbefaling** (som set i den ene vurdering der er lavet)
+* forsætte med felterne **vurderingsgrundlag** og **anbefaling** (som set i den ene vurdering, der er lavet)
 
 På den måde kan feedbacken stadig være tydelig og ærlig, uden at den kommer til at ligne karakterer eller bestået/dumpet. På den både passer evalueringsprocessen bedre til ideen om et arbejds- og dialogværktøj.
