@@ -1,6 +1,6 @@
 ---
 title: 3. Analyse - Analyse af processen omkring selvevalueringer i OS2
-nav_order: 7
+nav_order: 6
 parent: Specialeforberedende forløb hos OS2 2026
 ---
 

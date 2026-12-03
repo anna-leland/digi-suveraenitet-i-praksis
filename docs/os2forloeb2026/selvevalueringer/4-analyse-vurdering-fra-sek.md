@@ -1,6 +1,6 @@
 ---
 title: 4. Analyse - Semiotik i selvevaluering og feedback
-nav_order: 8
+nav_order: 7
 parent: Specialeforberedende forløb hos OS2 2026
 ---
 

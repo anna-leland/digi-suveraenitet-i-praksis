@@ -1,9 +1,3 @@
----
-title: Gameplan efterår 2026
-nav_order: 4
-parent: Specialeforberedende forløb hos OS2 2026
----
-
 
 # Gameplan for specialeforberedende forløb hos OS2 i efteråret 2026
 

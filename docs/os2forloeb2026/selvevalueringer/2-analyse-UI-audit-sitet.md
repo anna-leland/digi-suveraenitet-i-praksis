@@ -1,6 +1,6 @@
 ---
 title: 2. Analyse - audit.os2.eu hjemmesiden
-nav_order: 6
+nav_order: 5
 parent: Specialeforberedende forløb hos OS2 2026
 ---
 

@@ -1,9 +1,3 @@
----
-title: Onboarding august 2026
-nav_order: 3
-parent: Specialeforberedende forløb hos OS2 2026
----
-
 # Annas onboarding august 2026
 
 ## Gameplans uge for uge

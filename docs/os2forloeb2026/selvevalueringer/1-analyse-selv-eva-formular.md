@@ -1,6 +1,6 @@
 ---
 title: 1. Analyse - Selv-evalueringsformularen
-nav_order: 5
+nav_order: 4
 parent: Specialeforberedende forløb hos OS2 2026
 ---
 
