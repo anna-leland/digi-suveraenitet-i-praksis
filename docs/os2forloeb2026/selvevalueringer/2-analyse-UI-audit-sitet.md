@@ -1,10 +1,12 @@
 ---
-title: 2. Analyse - audit.os2.eu hjemmesiden
+title: 2. Hjemmesiden audit.os2.eu
 nav_order: 5
 parent: Specialeforberedende forløb hos OS2 2026
 ---
 
-# 2. **Analyse af audit.os2.eu hjemmesiden:**
+# 2. **Analyse af hjemmesiden audit.os2.eu**
+
+*For kontekst, anbefaler jeg at orientere sig i **[Baggrund, metode og teori](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/baggrund-metode-teori.html)** først, inden man dykker ned i de enkelte analyser.*
 
 ### Fokus og hovedfund
 

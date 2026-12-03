@@ -1,10 +1,12 @@
 ---
-title: 3. Analyse - Analyse af processen omkring selvevalueringer i OS2
+title: 3. Processen omkring selvevalueringer i OS2
 nav_order: 6
 parent: Specialeforberedende forløb hos OS2 2026
 ---
 
 # 3. Analyse af processen omkring selvevalueringer i OS2
+
+*For kontekst, anbefaler jeg at orientere sig i **[Baggrund, metode og teori](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/baggrund-metode-teori.html)** først, inden man dykker ned i de enkelte analyser.*
 
 ### Fokus og hovedfund 
 

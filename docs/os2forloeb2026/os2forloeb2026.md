@@ -17,7 +17,9 @@ Analyserne tager primært udgangspunkt i produktforvalternes perspektiv og deres
 
 Mit fokus er derfor på, hvordan formularen, hjemmesiden og kommunikationen omkring processen fungerer for dem, der skal bruge den. Analyserne går ikke nærmere ind i leverandørernes perspektiv eller de tekniske aspekter af governancekravene og deres efterlevelse. Det ligger uden for både undersøgelsens fokus og mine primære informationsvidenskabelige kompetencer, som særligt er inden for kommunikation, brugeroplevelse og organisationsforståelse.
 
-Arbejdet tager udgangspunkt i den første større anvendelse af OS2's governance-selvevalueringer i 2026 og munder ud i fire analyser med udpegning af problemområder og konkrete forslag til forbedringer af forløbet. For kontekst, anbefaler jeg at orientere sig i **Baggrund, metode og teori** først, inden man dykker ned i de enkelte analyser.
+Arbejdet tager udgangspunkt i den første større anvendelse af OS2's governance-selvevalueringer i 2026 og munder ud i fire analyser med udpegning af problemområder og konkrete forslag til forbedringer af forløbet. 
+
+For kontekst, anbefaler jeg at orientere sig i **[Baggrund, metode og teori](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/baggrund-metode-teori.html)** først, inden man dykker ned i de enkelte analyser.
 
 
 

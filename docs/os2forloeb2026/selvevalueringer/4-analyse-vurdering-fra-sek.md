@@ -1,10 +1,12 @@
 ---
-title: 4. Analyse - Semiotik i selvevaluering og feedback
+title: 4. Semiotik i selvevaluering og feedback
 nav_order: 7
 parent: Specialeforberedende forløb hos OS2 2026
 ---
 
 # 4. Analyse af semiotik i selvevaluering og feedback
+
+*For kontekst, anbefaler jeg at orientere sig i **[Baggrund, metode og teori](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/baggrund-metode-teori.html)** først, inden man dykker ned i de enkelte analyser.*
 
 ### Fokus og hovedfund
 

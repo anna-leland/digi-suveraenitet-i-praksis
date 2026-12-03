@@ -1,11 +1,12 @@
 ---
-title: 1. Analyse - Selv-evalueringsformularen
+title: 1. Selv-evalueringsformularen
 nav_order: 4
 parent: Specialeforberedende forløb hos OS2 2026
 ---
 
-
 # 1. **Analyse af selvevalueringsformularen:**
+
+*For kontekst, anbefaler jeg at orientere sig i **[Baggrund, metode og teori](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/baggrund-metode-teori.html)** først, inden man dykker ned i de enkelte analyser.*
 
 ### Fokus og hovedfund
 
