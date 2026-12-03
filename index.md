@@ -26,7 +26,7 @@ I efteråret 2026 har jeg undersøgt, hvor i selvevalueringsprocessen der opstå
 Baggrunden, metoderne og empirien jeg har indsamlet er beskrevet her: [Specialeforberedende forløb hos OS2 2026](./docs/os2forloeb2026/os2forloeb2026.html)
 
 ### Arbejdet er resulteret i fire analyser:
-
+* *For kontekst, anbefaler jeg at orientere sig i **[Baggrund, metode og teori](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/baggrund-metode-teori.html)** først, inden man dykker ned i de enkelte analyser.*
 * **[Selvevalueringsformularen:](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/1-analyse-selv-eva-formular.html)** Gennemgang af de 43 governancekrav og tilhørende vejledninger med forslag til tydeligere formuleringer og dokumentationskrav.
 * **[audit.os2.eu:](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/2-analyse-UI-audit-sitet.html)** Analyse af hjemmesidens brugeroplevelse, navigation og struktur med forslag til, hvordan den bedre kan understøtte produktforvalternes arbejde.
 * **[Selvevalueringsprocessen:](https://anna-leland.github.io/digi-suveraenitet-i-praksis/docs/os2forloeb2026/selvevalueringer/3-analyse-processen.html)** Analyse af, hvordan forløbet kommunikeres, herunder uklarheder om tidsfrister, offentliggørelse, feedback og endelige vurderinger.
